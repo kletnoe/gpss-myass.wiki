@@ -1,9 +1,11 @@
-### Commands
+## Core
+
+#### Commands
 * EQU
 * START
 * STORAGE
 
-### Blocks
+#### Blocks
 * ADOPT
 * ADVANCE
 * ASSIGN
@@ -12,14 +14,30 @@
 * GENERATE
 * LEAVE
 * MARK
-* MARK_DEMO
 * PRIORITY
 * QUEUE
 * SAVEVALUE
 * TERMINATE
 * TEST
 
-### Entities
+#### Entities
 * Queue
 * Savevalue
 * Storage
+
+
+## Facility package
+
+#### Entities
+* Facility
+
+## Table package
+
+#### Commands
+* TABLE
+
+#### Blocks
+* TABULATE
+
+#### Entities
+* Table
