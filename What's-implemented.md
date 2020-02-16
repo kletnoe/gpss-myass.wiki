@@ -1,9 +1,10 @@
-## Core
+## Builtin commands and blocks
 
 #### Commands
 * EQU
 * START
 * STORAGE
+* TABLE
 
 #### Blocks
 * ADOPT
@@ -17,27 +18,13 @@
 * PRIORITY
 * QUEUE
 * SAVEVALUE
+* TABULATE
 * TERMINATE
 * TEST
 
 #### Entities
+* Facility
 * Queue
 * Savevalue
 * Storage
-
-
-## Facility package
-
-#### Entities
-* Facility
-
-## Table package
-
-#### Commands
-* TABLE
-
-#### Blocks
-* TABULATE
-
-#### Entities
 * Table
